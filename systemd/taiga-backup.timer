@@ -1,0 +1,11 @@
+[Unit]
+Description=Run Taiga backup every Sunday at 00:00
+
+[Timer]
+OnCalendar=Sun *-*-* 00:00:00
+Persistent=true
+AccuracySec=1min
+Unit=taiga-backup.service
+
+[Install]
+WantedBy=timers.target

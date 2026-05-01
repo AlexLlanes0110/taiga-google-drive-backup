@@ -1,0 +1,28 @@
+# Secrets
+.env
+*.env
+!examples/*.env.example
+rclone.conf
+*.key
+*.pem
+*.crt
+*.p12
+secrets/
+private/
+
+# Backup artifacts
+*.tar
+*.tar.gz
+*.sql
+*.sql.gz
+SHA256SUMS
+manual-*/
+weekly-*/
+
+# Logs
+*.log
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/

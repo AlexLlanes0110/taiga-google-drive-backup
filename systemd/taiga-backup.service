@@ -1,0 +1,13 @@
+[Unit]
+Description=Taiga backup to remote storage
+Wants=docker.service network-online.target
+After=docker.service network-online.target
+
+[Service]
+Type=oneshot
+User=root
+Group=root
+EnvironmentFile=-/etc/taiga-backup/backup.env
+ExecStart=/opt/taiga-backup/backup-taiga.sh
+TimeoutStartSec=6h
+Nice=10
